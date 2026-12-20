@@ -1,0 +1,37 @@
+{
+ "iraq_start": 1073,
+ "exclusions": {
+  "missing HbA2": 6,
+  "implausible/missing CBC": 83,
+  "HbS variant": 18,
+  "HbF>=10% (major/HPFH/deltabeta)": 33
+ },
+ "iraq_final": 933,
+ "iraq_btt": 301,
+ "iraq_rbc": 126,
+ "iraq_iron": 229,
+ "india_n": 12345,
+ "india_btt": 562,
+ "basrah_pooled_scaler": {
+  "MCV": [
+   73.149,
+   11.351
+  ],
+  "MCH": [
+   23.499,
+   5.479
+  ],
+  "MCHC": [
+   31.765,
+   6.114
+  ],
+  "RBC": [
+   4.722,
+   1.336
+  ],
+  "HB": [
+   10.142,
+   2.694
+  ]
+ }
+}
