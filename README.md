@@ -1,6 +1,6 @@
 # Discrimination indices for β-thalassaemia trait and iron–HbA2 association: Iraqi and Indian HPLC cohorts
 
-Analysis code for the manuscript *"Transportability of red cell discrimination indices and the association of serum iron with HbA2 in β-thalassaemia trait screening: an external validation in HPLC-characterised Iraqi and Indian cohorts"* (Mnati MN, Saeed SM, Khalah SA, Gaiz AA; submitted to the Iraqi Journal of Hematology).
+Analysis code for the manuscript *"Transportability of Red Cell Discrimination Indices and the Association of Serum Iron with Hemoglobin A2 in β-Thalassemia Trait Screening: An External Validation in HPLC-Characterized Iraqi and Indian Cohorts"* (Saeed SM, Khalah SA, Gaiz AA; submitted to the Iraqi Journal of Hematology).
 
 ## What it does
 - Cleans the Ibn Al-Baladi (Baghdad) dataset with pre-specified plausibility rules and defines β-thalassaemia trait as HbA2 ≥ 3.5%.
@@ -16,6 +16,7 @@ pip install -r requirements.txt
 python scripts/iq_audit.py data/iraq/thalassimia.xlsx          # data-quality audit
 python scripts/analysis.py data/iraq/thalassimia.xlsx "data/india/HPLC data.csv" results
 python scripts/figs.py results data/iraq/thalassimia.xlsx
+python scripts/tables.py data/iraq/thalassimia.xlsx "data/india/HPLC data.csv" results   # Tables 1-2 with counts and Wilson CIs
 ```
 Outputs in `results/`: `index_performance.csv`, `iron_hba2.json`, `cohort_summary.json`, Figures 1–2. Bootstrap seed = 42.
 
