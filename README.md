@@ -1,6 +1,6 @@
-# Discrimination indices for β-thalassaemia trait and iron–HbA2 association: Iraqi and Indian HPLC cohorts
+# Diagnostic performance of red cell indices for β-thalassemia trait screening: Iraqi and Indian cohorts
 
-Analysis code for the manuscript *"Transportability of Red Cell Discrimination Indices and the Association of Serum Iron with Hemoglobin A2 in β-Thalassemia Trait Screening: An External Validation in HPLC-Characterized Iraqi and Indian Cohorts"* (Saeed SM, Khalah SA, Gaiz AA; submitted to the Iraqi Journal of Hematology).
+Analysis code for the manuscript *"Diagnostic Performance of Red Cell Indices for β-Thalassemia Trait Screening: A Comparative Study of Iraqi and Indian Cohorts"* (Saeed SM, Khalah SA, Gaiz AA; submitted to the Iraqi Journal of Hematology).
 
 ## What it does
 - Cleans the Ibn Al-Baladi (Baghdad) dataset with pre-specified plausibility rules and defines β-thalassaemia trait as HbA2 ≥ 3.5%.

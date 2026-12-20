@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "thal-indices-iraq-india: discrimination indices for beta-thalassaemia trait in Iraqi and Indian HPLC cohorts"
+title: "Diagnostic performance of red cell indices for beta-thalassemia trait screening: a comparative study of Iraqi and Indian cohorts (analysis code)"
 authors:
   - family-names: Saeed
     given-names: Shaymaa M.
